@@ -1,0 +1,82 @@
+
+:root {
+    /* colors :0 */
+    --black: #000000;
+    --dark-purple: #30273C;
+    --medium-purple: #5A5168;
+    --light-purple: #857994;
+    --white-purple: #ADA8B7;
+    --light-brown: #5C3A30;
+    --medium-brown: #402824; 
+    --ivanna-purple: #9D6FD6;
+    --dark-yellow: #ECA060;
+    --medium-yellow: #FFCE82;
+    --light-yellow: #FFF4DC;
+
+
+    /* typography :) */
+    --pixel: 'silkscreen', sans-serif;
+    --regular: 'outfit', sans-serif;
+
+    /* typography sizes */
+    --heading-1: 70px;
+    --heading-2: 34px;
+    --heading-3: 28px;
+    --heading-4: 24px;
+    --heading-5: 32px;
+    --body: 20px;
+    --tiny: 24px;
+
+    /* drop shadow */
+    --drop-shadow: 19px 19px 0px 0px rgba(0, 0, 0, 0.50);
+
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.tag {
+    color: var(--light-purple);
+    text-align: center;
+    font-family: var(--pixel);
+    color: var(--dark-purple);
+    font-size: var(--tiny);
+}
+
+.button_1 {
+    background-color: var(--ivanna-purple);
+    color: var(--dark-purple);
+    text-align: center;
+    font-family: var(--pixel);
+    font-size: var(--heading-4);
+    box-shadow: 5px 5px 0 var(--light-purple);
+    padding: 14px 22px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.button_1:active {
+    transform: translate(5px, 5px);
+    box-shadow: 0 0 0 var(--light-purple);
+}
+
+.button_2 {
+    background-color: transparent;
+    color: var(--light-purple);
+    text-align: center;
+    font-family: var(--pixel);
+    font-size: var(--heading-4);
+    padding: 14px 22px;
+    border: solid 3px var(--light-purple);
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.button_2:active {
+    transform: translate(5px, 5px);
+    background-color: var(--dark-purple);
+}
