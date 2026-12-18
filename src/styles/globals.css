@@ -65,12 +65,12 @@ html {
 
 .button_2 {
     background-color: transparent;
-    color: var(--light-purple);
+    color: white;
     text-align: center;
     font-family: var(--pixel);
     font-size: var(--heading-4);
     padding: 14px 22px;
-    border: solid 3px var(--light-purple);
+    border: solid 3px white;
     cursor: pointer;
     text-decoration: none;
     display: inline-block;
@@ -78,5 +78,5 @@ html {
 
 .button_2:active {
     transform: translate(5px, 5px);
-    background-color: var(--dark-purple);
+    background-color: rgba(0, 0, 0, 0.5);
 }
