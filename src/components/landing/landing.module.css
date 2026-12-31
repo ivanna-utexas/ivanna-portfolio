@@ -48,13 +48,52 @@
 }
 
 .hint {
+  all: unset;                     /* strip every default button style */
   position: absolute;
   bottom: 5vh;
   left: 50%;
   translate: -50% 0;
-  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
   transition: opacity 0.4s;
-  animation: bob 1.6s ease-in-out infinite;
+}
+
+.hintText {
+  font-family: var(--pixel);
+  font-size: var(--heading-4);
+  letter-spacing: 2px;
+  color: #f3e3c8;
+  text-shadow: 2px 2px 0 #0a0810, 0 0 12px rgba(255, 207, 134, 0.5);  /* hard pixel shadow + warm glow */
+  animation: blink 1.2s steps(1) infinite;
+}
+
+.arrow {
+  width: 21px;
+  height: 12px;
+  fill: #ffcf86;
+  filter: drop-shadow(2px 2px 0 #0a0810);
+  animation: hop 0.8s steps(2) infinite;
+}
+
+.hint:focus-visible .hintText {
+  outline: 2px dashed #ffcf86;
+  outline-offset: 6px;
+}
+
+@keyframes blink {
+  0%, 70% { opacity: 1; }
+  71%, 100% { opacity: 0; }
+}
+
+@keyframes hop {
+  50% { transform: translateY(5px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hintText, .arrow { animation: none; }
 }
 
 

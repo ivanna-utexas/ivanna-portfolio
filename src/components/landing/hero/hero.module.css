@@ -1,0 +1,45 @@
+.hero {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+  background: #2a1a17;
+}
+
+/* Covers the screen at the art's 16:9 shape, like the landing */
+.stage {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: max(100vw, calc(100vh * 16 / 9));
+  aspect-ratio: 16 / 9;
+  transform: translate(-50%, -50%);
+}
+
+.layer,
+.character {
+  position: absolute;
+  inset: 0;
+}
+
+.frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  image-rendering: pixelated;
+  user-select: none;
+}
+
+/* Same warm light the landing ends on, so the cut between them is invisible */
+.glow {
+  position: absolute;
+  inset: 0;
+  background: #ffcf86;
+  pointer-events: none;
+  transition-property: opacity;
+  transition-timing-function: ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .glow { transition: none; }
+}
